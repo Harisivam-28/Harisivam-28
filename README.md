@@ -193,7 +193,7 @@ Electrical & Electronics Engineering
 ## ■ Achievement
 
 🏆 Participated in a **24-Hour Hackathon**
-SHORTLISTED FOR SIH HACKATHON
+   ,SHORTLISTED FOR SIH HACKATHON
 
 ---
 
