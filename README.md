@@ -30,7 +30,7 @@
 
 ## ■ About Me
 
-```yaml
+yaml
 name: HARISIVAM T
 education: B.E - Electrical and Electronics Engineering
 college: KIT - Kalaignarkarunanidhi Institute of Technology
