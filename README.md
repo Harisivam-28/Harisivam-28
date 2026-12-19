@@ -57,40 +57,6 @@ I enjoy building practical projects that combine software and hardware to solve 
 
 ---
 
-## ■■ Tech Stack
-
-### Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,c,php,javascript"/>
-</p>
-
-### Web Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,laravel"/>
-</p>
-
-### Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql"/>
-</p>
-
-### Tools & Technologies
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,linux"/>
-</p>
-
-### Hardware & Embedded
-
-<p>
-<img src="https://skillicons.dev/icons?i=arduino,arduino"/>
-</p>
-
----
-
 ## ■ Experience
 
 ### ■ Web Developer — Athulam Arusuvai
